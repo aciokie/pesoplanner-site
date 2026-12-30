@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PesoPlanner — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0f172a; --muted:#64748b; --accent:#059669; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Plus Jakarta Sans", system-ui, sans-serif; background: #eef2f8; color: var(--ink); line-height: 1.7; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 40px 20px 60px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 34px; box-shadow: 0 4px 18px rgba(15,23,42,.05); }
+  h1 { font-family: Sora, sans-serif; font-size: 28px; margin-bottom: 4px; }
+  .updated { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+  h2 { font-family: Sora, sans-serif; font-size: 18px; margin: 26px 0 8px; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 5px 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  .top { display: block; margin-bottom: 18px; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <a class="top" href="index.html">← Back to PesoPlanner</a>
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: December 30, 2026 · <!--CONTACT_EMAIL--></div>
+
+    <h2>1. What PesoPlanner is</h2>
+    <p>PesoPlanner is a personal budget planner web application built on Google Apps Script. It runs as the signed-in Google user and stores every record in a spreadsheet named <b>“PesoPlanner Data”</b> that the app creates in the user's own Google Drive. The publisher of PesoPlanner operates the app but <b>does not operate any server that stores user data</b>: application data is processed and stored inside the user's own Google account, under Google's terms and privacy practices.</p>
+
+    <h2>2. Information PesoPlanner handles</h2>
+    <ul>
+      <li><b>Financial records you enter:</b> transactions, income, expenses, categories, budgets, goals and contributions, bills and bill payments, fixed monthly income, account names and balances, transfers, debts and debt payments, manually entered investment holdings and portfolio snapshots, and recurring transaction rules.</li>
+      <li><b>Your email address:</b> used to identify which account is signed in during a session and to label the account in the interface.</li>
+      <li><b>Browser storage:</b> your chosen color theme and a small app-version indicator are stored in your browser's local storage. Financial records are not stored in browser storage.</li>
+    </ul>
+
+    <h2>3. Where information is stored</h2>
+    <p>All application data is stored in the user's own “PesoPlanner Data” Google spreadsheet in the user's Google Drive. The app stores the ID of that spreadsheet in the user's private Apps Script User Properties so it can reopen the same sheet on later visits. The publisher has no access to a user's spreadsheet or data unless the user chooses to share it (for example, by exporting a backup file and sending it to us for support).</p>
+
+    <h2>4. Permissions requested (OAuth scopes)</h2>
+    <ul>
+      <li><b>Google Sheets</b> (<code>https://www.googleapis.com/auth/spreadsheets</code>) — used to create the user's “PesoPlanner Data” spreadsheet and to read and write the user's records in it.</li>
+      <li><b>Email address</b> (<code>https://www.googleapis.com/auth/userinfo.email</code>) — used to identify the signed-in account.</li>
+    </ul>
+    <p>PesoPlanner does not request access to Google Drive files, Gmail, contacts, photos, calendar, location or any other Google service. The app does not use Google user data for advertising, analytics, machine learning, or any purpose other than operating the features described above. Data is never sold or shared with third parties.</p>
+
+    <h2>5. How information is used</h2>
+    <p>Information is used solely to operate the planner features the user chooses: showing dashboards, totals, budgets, goals, bills, accounts, debts, investments, reports and backups. The app includes no advertising, no analytics trackers and no third-party finance database.</p>
+
+    <h2>6. Data retention and deletion</h2>
+    <p>Records remain in the user's own spreadsheet until the user deletes them. A user can:</p>
+    <ul>
+      <li>Delete individual records inside the app at any time;</li>
+      <li>Export a full JSON backup (Settings → Complete backup) or a CSV of transactions at any time;</li>
+      <li>Delete the “PesoPlanner Data” spreadsheet from their Google Drive, which removes their data;</li>
+      <li>Revoke the app's access in <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account → Security → Third-party access</a>, which stops all app access immediately.</li>
+    </ul>
+
+    <h2>7. Third-party services</h2>
+    <p>The app is hosted by Google Apps Script and stores data in Google Sheets; Google handles those services under Google's own terms and privacy policy. The interface loads the Sora and Plus Jakarta Sans fonts from Google Fonts. The publisher does not add any other third-party service.</p>
+
+    <h2>8. Children</h2>
+    <p>PesoPlanner is a general-audience personal finance tool and is not directed at children under 13.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If the app's permissions, storage or features change, this policy will be updated and the date above revised.</p>
+
+    <h2>10. Contact</h2>
+    <p>For questions about this policy or the app: <b><!--CONTACT_EMAIL--></b></p>
+  </div>
+</div>
+</body>
+</html>

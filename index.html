@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PesoPlanner — a private budget planner for your Google account</title>
+<meta name="description" content="PesoPlanner is a free personal budget planner (PHP) that stores every record in your own private Google Sheet. Track income, expenses, budgets, goals, bills, accounts and debts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0f172a; --muted:#64748b; --accent:#059669; --card:#fff; --bg:#eef2f8; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Plus Jakarta Sans", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px 60px; }
+  header.hero { background: linear-gradient(135deg, #059669 0%, #0d9488 55%, #0891b2 100%); color: #fff; padding: 64px 20px 56px; text-align: center; }
+  header.hero h1 { font-family: Sora, sans-serif; font-size: 40px; letter-spacing: -.02em; }
+  header.hero p { max-width: 620px; margin: 14px auto 0; font-size: 17px; opacity: .95; }
+  .cta { display: inline-block; margin-top: 26px; background: #fff; color: #065f46; font-weight: 800; padding: 14px 28px; border-radius: 14px; text-decoration: none; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+  .cta:hover { transform: translateY(-1px); }
+  section { background: var(--card); border-radius: 18px; border: 1px solid #e2e8f0; padding: 28px; margin-top: 24px; box-shadow: 0 4px 18px rgba(15,23,42,.05); }
+  h2 { font-family: Sora, sans-serif; font-size: 21px; margin-bottom: 12px; }
+  h3 { font-size: 15px; margin: 18px 0 6px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .grid { display: grid; gap: 12px; }
+  @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+  .feat { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; }
+  .feat b { display: block; margin-bottom: 3px; }
+  .feat span { font-size: 14px; color: var(--muted); }
+  .muted { color: var(--muted); font-size: 14px; }
+  .note { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 12px; padding: 14px 16px; font-size: 14px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 30px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>PesoPlanner</h1>
+  <p>A free, private budget planner in Philippine pesos. Every record lives in <b>your own Google Sheet</b> — we never see, share or sell your data.</p>
+  <a class="cta" href="https://script.google.com/macros/s/AKfycbyjyY13jyRKopqKMWrkPbVlP-jcYaZFuvNzb2HUrCbzF-PocHJP-QN9uO1Kr12amaFA/exec">Open PesoPlanner →</a>
+</header>
+<div class="wrap">
+
+  <section>
+    <h2>Why PesoPlanner</h2>
+    <p>Most budget apps keep your financial records on the developer's servers. PesoPlanner takes a different approach: the app creates a spreadsheet called <b>“PesoPlanner Data”</b> in <b>your own Google Drive</b> and every peso you record is stored there. You can open that sheet anytime, export a full JSON backup, or remove the app's access from your Google account — your data is simply yours.</p>
+  </section>
+
+  <section>
+    <h2>Features</h2>
+    <div class="grid">
+      <div class="feat"><b>Income &amp; expenses</b><span>Log transactions in seconds; totals update instantly.</span></div>
+      <div class="feat"><b>Monthly budgets</b><span>Per-category limits, pace forecast, over-budget alerts.</span></div>
+      <div class="feat"><b>Recurring bills</b><span>Track monthly bills with a real paid history per month.</span></div>
+      <div class="feat"><b>Fixed monthly income</b><span>Your salary counts itself every month, automatically.</span></div>
+      <div class="feat"><b>Carry-over balance</b><span>Leftover money rolls forward into current and future months.</span></div>
+      <div class="feat"><b>Savings goals</b><span>Set targets, contribute, watch the progress bars fill.</span></div>
+      <div class="feat"><b>Accounts &amp; transfers</b><span>Cash, bank, savings — move money between them.</span></div>
+      <div class="feat"><b>Debt tracker</b><span>Balances, payments and payoff estimates at a glance.</span></div>
+      <div class="feat"><b>Investments</b><span>Track holdings and portfolio value over time.</span></div>
+      <div class="feat"><b>Backups &amp; CSV</b><span>Export everything as JSON, or transactions as CSV.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ul>
+      <li>Sign in with your Google account — that is your login; there is no separate password.</li>
+      <li>On first open, the app creates a private <b>“PesoPlanner Data”</b> spreadsheet in your Google Drive.</li>
+      <li>All features read and write only that one spreadsheet, using Google's Sheets service.</li>
+      <li>Sign out or remove access anytime from your Google Account settings — the data stays in your sheet, under your control.</li>
+    </ul>
+    <div class="note" style="margin-top:14px"><b>Our permissions:</b> PesoPlanner asks only for <b>Google Sheets</b> (to store your records in your own sheet) and <b>your email address</b> (to label your account). It does <b>not</b> request access to your Google Drive files, Gmail, photos, contacts or anything else. See the <a href="privacy.html">privacy policy</a>.</div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p class="muted">Questions, bug reports or feature ideas: <b><!--CONTACT_EMAIL--></b></p>
+  </section>
+
+  <footer>PesoPlanner · <a href="privacy.html">Privacy policy</a> · Built with Google Apps Script + Sheets</footer>
+</div>
+</body>
+</html>
